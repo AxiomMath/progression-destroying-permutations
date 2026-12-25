@@ -1,0 +1,17 @@
+# outputs of running the verification scripts
+tables.bin
+H3/checked
+H3/direct
+H3/directub
+H3/half
+H3/packet-*
+H3/scan
+H4/audit
+F10/low
+F10/high
+F11/swap
+F11/verify
+F11/witnesses
+K12/exact
+D5/es.tgz
+D5/register
